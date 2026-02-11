@@ -1,0 +1,9 @@
+Evaluation Results
+==================
+Checkpoint: models/checkpoints/vae_final.pth
+Latent Dim: 128
+Input Dim: 128
+
+Metrics:
+FID Score: 0.5276
+Inception Score: 9.2664
